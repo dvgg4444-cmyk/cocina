@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog de Diego Vargas</title>
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="inicio">
+
+  <header>
+    <nav>
+      <a href="index.html" class="logo" aria-label="Ir al inicio">
+        <img src="chef.png" alt="logo de mi blog">
+        <span>BLOG DE DIEGO VARGAS</span>
+      </a>
+
+      <ul class="menu">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#recetas">Recetas</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><button id="theme-toggle" class="boton-receta">🌙 Modo</button></li>
+      </ul>
+
+      <button class="hamburger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <aside class="sidebar" aria-hidden="true">
+    <button class="close-btn" aria-label="Cerrar menú">✖</button>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#recetas">Recetas</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><button id="theme-toggle" class="boton-receta">🌙 Modo</button></li>
+    </ul>
+  </aside>
+
+  <main>
+    <section id="inicio" class="receta-card">
+      <h1>¡Bienvenido al Blog de Diego Vargas!</h1>
+      <p>Aquí encontrarás recetas fáciles, rápidas y deliciosas para cualquier ocasión.</p>
+      <p><a href="#recetas" class="boton-receta">Ver recetas destacadas</a></p>
+    </section>
+
+    <section id="recetas">
+      <h2>Recetas Destacadas</h2>
+
+      <article class="receta-card">
+        <h3>🍳 Huevo a la Mexicana</h3>
+        <figure>
+          <img src="huevo ala mexicana.jpg" alt="Huevo a la mexicana">
+          <figcaption>Huevito rico con jitomate, cebolla y chile.</figcaption>
+        </figure>
+        <p>Perfecto para el desayuno acompañado de frijoles refritos y tortillas.</p>
+        <p>⏱ 10 min | ⭐ Súper fácil</p>
+        <a href="huevo-mexicana.html" class="boton-receta">Ver receta completa</a>
+      </article>
+
+      <article class="receta-card">
+        <h3>🥪 Sándwich</h3>
+        <figure>
+          <img src="sandwich.jpg" alt="Sándwich casero">
+          <figcaption>Sándwich clásico con jamón, queso y vegetales.</figcaption>
+        </figure>
+        <p>Ideal para una comida ligera o para llevar a la escuela/trabajo.</p>
+        <p>⏱ 5-7 min | ⭐ Fácil</p>
+        <a href="sandwich.html" class="boton-receta">Ver receta completa</a>
+      </article>
+
+      <article class="receta-card">
+        <h3>🍋 Limonada Fresca</h3>
+        <figure>
+          <img src="limonada.jpg" alt="Vaso de limonada">
+          <figcaption>Limonada fresca y natural para días calurosos.</figcaption>
+        </figure>
+        <p>Refrescante bebida que combina limón, azúcar y agua mineral.</p>
+        <p>⏱ 5 min | ⭐ Fácil</p>
+        <a href="agua-limon.html" class="boton-receta">Ver receta completa</a>
+      </article>
+    </section>
+
+    <section id="sobre-mi" class="receta-card">
+      <h2>Sobre mí</h2>
+      <img src="diego.jpg" alt="Foto de Diego">
+      <p>Hola, soy Diego Vargas Martínez. Me gusta cocinar recetas sencillas y prácticas que cualquiera pueda disfrutar.  
+      En este blog quiero compartir mi pasión por la cocina casera y fácil de preparar.</p>
+      <p>Sígueme en mis redes sociales:  
+        Instagram: <a href="https://www.instagram.com/dvm10_27?igsh=MWVzcmg0dDJoNHQ3bg==">📸</a>
+      </p>
+    </section>
+
+    <section id="newsletter" class="receta-card">
+      <h2>Suscríbete</h2>
+      <p>Recibe nuevas recetas directamente en tu correo</p>
+      <form id="newsletter-form">
+        <label for="email">Correo:</label>
+        <input type="email" id="email" placeholder="ejemplo@correo.com" required>
+        <button type="submit" class="boton-receta">Suscribirse</button>
+      </form>
+      <p id="mensaje"></p>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <p>Contacto: <a href="mailto:diegovargas@gmail.com">diegovargas@gmail.com</a></p>
+    <p>&copy; BLOG DE DIEGO VARGAS MARTÍNEZ</p>
+  </footer>
+
+</body>
+</html>
+
+
